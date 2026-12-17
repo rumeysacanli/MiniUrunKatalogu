@@ -1,0 +1,42 @@
+export const products = [
+  {
+    id: 'p1',
+    name: 'Kablosuz Fare',
+    price: 450,
+    category: 'Aksesuar',
+    stock: 8,
+    description: 'Bluetooth bağlantılı ergonomik fare',
+  },
+  {
+    id: 'p2',
+    name: 'Mekanik Klavye',
+    price: 1800,
+    category: 'Aksesuar',
+    stock: 0,
+    description: 'Mekanik tuşlu klavye',
+  },
+  {
+    id: 'p3',
+    name: 'USB-C Çoklayıcı',
+    price: 650,
+    category: 'Bağlantı',
+    stock: 12,
+    description: 'HDMI, USB 3.0 ve kart okuyucu destekli 6’sı 1 arada adaptör',
+  },
+  {
+    id: 'p4',
+    name: 'Laptop Standı',
+    price: 520,
+    category: 'Ofis',
+    stock: 5,
+    description: 'Ayarlanabilir alüminyum dizüstü bilgisayar yükseltici',
+  },
+  {
+    id: 'p5',
+    name: 'Kulak İçi Kulaklık',
+    price: 980,
+    category: 'Ses',
+    stock: 0,
+    description: 'Gürültü azaltma özellikli kablosuz kulaklık',
+  },
+];
